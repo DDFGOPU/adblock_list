@@ -66,10 +66,10 @@ cn.bing.com##.b_msg
 m.qidian.com##.pl-22px
 ##.msop100
 *.com:8004/*
-91short.com##.player-info
+##.player-info
 |https://js23.iislm.com/ap.js?v=2
-x-91short.com##.msop100
-x-91short.com##.player-info
+##.msop100
+##.player-info
 ||nowcighskv.icu^
 ||nowcighskv.top^
 ||iislm2.com/^
