@@ -74,4 +74,6 @@ m.qidian.com##.pl-22px
 ||nowcighskv.top^
 ||iislm2.com/^
 ||iislm.com/^
-*.icu/*
+||*.icu^$script
+||*.icu^$third-party
+||*.top^$third-party
